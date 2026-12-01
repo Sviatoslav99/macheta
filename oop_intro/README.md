@@ -13,6 +13,7 @@
 - [my_name.py](my_name.py) — Python-скрипт із допрацьованим класом `MyName`;
 - [oop_intro.ipynb](oop_intro.ipynb) — виконаний Jupyter Notebook із лекційними прикладами та перевіркою всіх завдань;
 - [users.txt](users.txt) та [users_notebook.txt](users_notebook.txt) — файли з результатами роботи методу `save_to_file()`;
+- [classes_and_constructor.md](classes_and_constructor.md) — конспект із теорією про класи, конструктор `__init__` та прикладом класу `Car`;
 - [README.md](README.md) — звіт до роботи.
 
 ---
